@@ -1,0 +1,19 @@
+{
+  "dataProductDescriptor" : "1.0.0",
+  "info" : {
+    "fullyQualifiedName" : "urn:dpds:crifPlayground:dataproducts:annamariaBoniProductAnag:1",
+    "domain" : "annamariaboniRetail",
+    "name" : "annamariaBoniProductAnag",
+    "displayName" : "Annamaria Boni Product Anag",
+    "description" : "Data Product that manages product master data",
+    "version" : "1.0.0",
+    "owner" : {
+      "id" : "a.boni@crif.com",
+      "name" : "Annamaria Boni"
+    }
+  },
+  "interfaceComponents" : {
+    "inputPorts" : [ ],
+    "outputPorts" : [ ]
+  }
+}
