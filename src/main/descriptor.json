@@ -6,7 +6,7 @@
     "name" : "annamariaBoniProductAnag",
     "displayName" : "Annamaria Boni Product Anag",
     "description" : "Data Product that manages product master data",
-    "version" : "1.0.0",
+    "version" : "1.0.1",
     "owner" : {
       "id" : "a.boni@crif.com",
       "name" : "Annamaria Boni"
@@ -48,7 +48,7 @@
             "schema" : {
               "databaseSchemaName" : "cdm",
               "tables" : [ {
-                "version" : "1.0.0",
+                "version" : "1.0.1",
                 "specification" : "json-schema",
                 "specificationVersion" : "1",
                 "definition" : {
@@ -56,10 +56,26 @@
                   "displayName" : "dim_product",
                   "description" : "Dimensional table for product sku master data",
                   "physicalType" : "BASE_TABLE",
-                  "properties" : { },
+                  "properties" : {
+                    "sku_id" : {
+                      "name" : "sku_id",
+                      "displayName" : "sku_id",
+                      "physicalType" : "integer",
+                      "description" : "",
+                      "ordinalPosition" : 1
+                    },
+                    "sku_code" : {
+                      "name" : "sku_code",
+                      "displayName" : "sku_code",
+                      "physicalType" : "varchar",
+                      "description" : "",
+                      "ordinalPosition" : 2
+                    }
+                  },
                   "s-context" : {
                     "s-base" : "https://demo.blindata.io/logical/namespaces/name/annamariaboniRetail#",
-                    "s-type" : "[ProductSku]"
+                    "s-type" : "[ProductSku]",
+                    "sku_id" : "[ProductSku].productSkuIdentifier"
                   }
                 }
               } ]
